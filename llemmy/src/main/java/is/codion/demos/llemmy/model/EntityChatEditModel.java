@@ -167,7 +167,7 @@ public final class EntityChatEditModel extends SwingEntityEditModel {
 						.items(chatModels.stream()
 										.map(model -> item(model, model.provider().name()))
 										.toList())
-						.selected(chatModels.getFirst())
+						.selectedValue(chatModels.getFirst())
 						.build();
 	}
 

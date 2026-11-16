@@ -1,5 +1,5 @@
 [versions]
-codion = "0.18.93"
+codion = "0.18.94"
 langchain4j = "1.12.2"
 flatlaf = "3.8"
 flatlaf-inter = "4.1"

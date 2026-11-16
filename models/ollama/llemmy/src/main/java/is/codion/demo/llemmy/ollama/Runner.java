@@ -48,7 +48,7 @@ public final class Runner {
 						.baseUrl("http://localhost:" + PORT)
 						.modelName(Dialogs.select()
 										.comboBox(MODELS)
-										.defaultSelection(ORCA_MINI)
+										.selectedItem(ORCA_MINI)
 										.title("Select model")
 										.select()
 										.orElseThrow(CancelException::new))

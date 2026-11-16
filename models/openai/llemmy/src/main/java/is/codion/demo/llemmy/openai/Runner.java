@@ -51,7 +51,7 @@ public final class Runner {
 										.show())
 						.modelName(Dialogs.select()
 										.comboBox(MODELS)
-										.defaultSelection(GPT_4_O_MINI.toString())
+										.selectedItem(GPT_4_O_MINI.toString())
 										.title("Select model")
 										.select()
 										.orElseThrow(CancelException::new))
