@@ -23,9 +23,9 @@ import is.codion.framework.domain.DomainType;
 import is.codion.framework.domain.entity.EntityDefinition;
 import is.codion.framework.domain.entity.EntityFormatter;
 import is.codion.framework.domain.entity.EntityType;
-import is.codion.framework.domain.entity.attribute.Attribute;
 import is.codion.framework.domain.entity.attribute.Column;
 import is.codion.framework.domain.entity.attribute.Column.Converter;
+import is.codion.framework.domain.entity.attribute.Property;
 
 import dev.langchain4j.data.message.ChatMessageType;
 
@@ -66,7 +66,7 @@ public final class Llemmy extends DomainModel {
 		Column<ChatMessageType> MESSAGE_TYPE = TYPE.column("message_type", ChatMessageType.class);
 		Column<LocalDateTime> TIMESTAMP = TYPE.localDateTimeColumn("timestamp");
 		// Derived from TIMESTAMP, not a table column
-		Attribute<LocalTime> TIME = TYPE.localTimeAttribute("time");
+		Property<LocalTime> TIME = TYPE.localTimeProperty("time");
 		Column<String> MESSAGE = TYPE.stringColumn("message");
 		Column<String> STACK_TRACE = TYPE.stringColumn("stack_trace");
 		// Duration used as custom column type
